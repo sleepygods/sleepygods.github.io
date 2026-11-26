@@ -197,3 +197,31 @@ h2{font-family:Cinzel,Georgia,serif;font-weight:800;font-size:clamp(30px,4.2vw,5
 .world small{margin-bottom:56px}
 .logo span{white-space:nowrap}
 @media(max-width:520px){.logo span{font-size:17px}.logo img{width:32px;height:32px}.langs a,.langs span{padding:4px 9px;font-size:12px}}
+/* cards + gifts */
+.collect{position:relative;overflow:hidden;color:#fff;padding:90px 0 80px;background:linear-gradient(180deg,#2a1f66 0%,#3b2a7a 55%,#5a3a86 100%)}
+.collect .wrap{position:relative;z-index:1}
+.collect h2{color:#fff}
+.collect .shead>p,.collect .gtxt>p{color:#d6cdfa}
+.collect .kick{color:var(--gold)}
+.fan{list-style:none;padding:20px 0 30px;margin:0;display:flex;justify-content:center}
+.fan li{width:190px;flex:0 0 auto;margin:0 -24px;transform:translateY(var(--y)) rotate(var(--r));transform-origin:50% 120%;transition:transform .25s,filter .25s;filter:drop-shadow(0 16px 22px #0008)}
+.fan li:nth-child(4){z-index:3}.fan li:nth-child(3),.fan li:nth-child(5){z-index:2}
+.fan li:hover{transform:translateY(-22px) rotate(0) scale(1.06);z-index:6}
+.fan img{display:block;width:100%;height:auto}
+.gifts{margin-top:50px;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;background:#ffffff10;border:1px solid #ffffff22;border-radius:28px;padding:34px 36px}
+.gtxt h2{font-size:30px;margin:0 0 10px}
+.gtxt>p{font-size:16px;line-height:1.55;margin:0 0 18px}
+.gchips{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.gchips li{display:flex;gap:12px;align-items:center;background:#ffffff14;border-radius:16px;padding:10px 14px}
+.gchips .ic{font-size:24px;width:40px;height:40px;display:grid;place-items:center;background:#ffffff1f;border-radius:12px;flex:0 0 auto}
+.gchips b{display:block;font-weight:900;font-size:15px}
+.gchips small{display:block;font-size:13.5px;font-weight:700;color:#d6cdfa;line-height:1.35}
+.wardrobe{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;justify-items:center;background:radial-gradient(circle at 50% 60%,#ffd77a33,transparent 70%)}
+.wardrobe img{width:100%;max-width:150px;height:auto;filter:drop-shadow(0 8px 10px #0006)}
+.wardrobe img:nth-child(4){grid-column:1/2}
+@media(max-width:960px){.gifts{grid-template-columns:1fr}.fan li{width:150px;margin:0 -22px}}
+@media(max-width:520px){.fan li{width:118px;margin:0 -20px}.fan li:first-child,.fan li:last-child{display:none}.gifts{padding:24px 18px}.gtxt h2{font-size:24px}.wardrobe img{max-width:110px}}
+.wardrobe{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0}
+.wardrobe img{width:32%}
+.wardrobe img{max-width:200px;width:33%}
+@media(max-width:520px){.fan li{width:96px;margin:0 -14px}.wardrobe img{max-width:none;width:33%}}
