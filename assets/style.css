@@ -225,3 +225,25 @@ h2{font-family:Cinzel,Georgia,serif;font-weight:800;font-size:clamp(30px,4.2vw,5
 .wardrobe img{width:32%}
 .wardrobe img{max-width:200px;width:33%}
 @media(max-width:520px){.fan li{width:96px;margin:0 -14px}.wardrobe img{max-width:none;width:33%}}
+/* Keeper's promise */
+.promise{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.promise .pk{text-align:left}
+.promise .pk img{width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,#fff3c4,#ffd77a);border:4px solid var(--gold);padding:8px;margin-bottom:18px;box-shadow:0 10px 24px #2b214022}
+.promise .lead{font-size:17px;color:var(--mute);margin-top:12px;max-width:24em}
+.plist{list-style:none;margin:0;padding:26px 28px;background:#fff;border-radius:28px;border:2px solid #f1e2c2;position:relative;display:grid;gap:18px}
+.plist::before{content:"";position:absolute;left:-14px;top:60px;width:26px;height:26px;background:#fff;border-left:2px solid #f1e2c2;border-bottom:2px solid #f1e2c2;transform:rotate(45deg)}
+.plist li{display:flex;gap:14px;align-items:flex-start}
+.plist li+li{border-top:1px dashed #ecdcbc;padding-top:18px}
+.plist .ic{flex:0 0 auto;width:42px;height:42px;display:grid;place-items:center;font-size:22px;background:#fff7e0;border-radius:50%;border:2px solid var(--gold)}
+.plist h3{font-size:17px;font-weight:900;margin:0 0 3px}
+.plist p{font-size:15px;color:var(--mute);line-height:1.5;margin:0}
+@media(max-width:960px){.promise{grid-template-columns:1fr;gap:26px}.promise .pk{text-align:center}.promise .lead{margin-inline:auto}.plist::before{left:50%;top:-14px;transform:translateX(-50%) rotate(135deg)}}
+@media(max-width:960px){.promise .pk img{margin-left:auto;margin-right:auto}}
+/* balance pass 1127: promise without Keeper image, own tint, 2x2 list */
+.honest{background:#f4eefc}
+.promise{grid-template-columns:1fr;gap:30px}
+.promise .pk{text-align:center}.promise .lead{margin-inline:auto}
+.plist{grid-template-columns:1fr 1fr;gap:22px 34px;border-color:#e4d8f7}
+.plist::before{display:none}
+.plist li+li{border-top:0;padding-top:0}
+@media(max-width:700px){.plist{grid-template-columns:1fr}}
