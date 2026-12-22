@@ -247,3 +247,17 @@ h2{font-family:Cinzel,Georgia,serif;font-weight:800;font-size:clamp(30px,4.2vw,5
 .plist::before{display:none}
 .plist li+li{border-top:0;padding-top:0}
 @media(max-width:700px){.plist{grid-template-columns:1fr}}
+/* Instagram (2026-12-22) */
+.insta{padding:80px 0;background:#fff1e4}
+.insta .wrap{display:grid;grid-template-columns:minmax(260px,1fr) 2fr;gap:44px;align-items:center}
+.insta .igtxt p:not(.kick){color:var(--sub);font-size:18px;margin:10px 0 24px}
+.igbtn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;border-radius:999px;padding:12px 22px 12px 16px;font-weight:900;font-size:16px;box-shadow:0 6px 0 var(--gold2)}
+.igbtn svg{color:var(--gold)}
+.igbtn b{color:var(--gold)}
+.igrid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.igrid li:nth-child(2){transform:translateY(-14px)}
+.igrid a{display:block;border-radius:18px;overflow:hidden;border:4px solid #fff;box-shadow:0 12px 26px #2b214033;transition:transform .2s}
+.igrid a:hover{transform:translateY(-4px) rotate(-1deg)}
+.igrid img{display:block;width:100%;height:auto}
+.foot .fig{display:inline-flex;align-items:center;gap:6px}
+@media (max-width:760px){.insta .wrap{grid-template-columns:1fr;gap:28px}.igrid{gap:10px}.igrid li:nth-child(2){transform:none}}
