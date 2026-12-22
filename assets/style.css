@@ -261,3 +261,11 @@ h2{font-family:Cinzel,Georgia,serif;font-weight:800;font-size:clamp(30px,4.2vw,5
 .igrid img{display:block;width:100%;height:auto}
 .foot .fig{display:inline-flex;align-items:center;gap:6px}
 @media (max-width:760px){.insta .wrap{grid-template-columns:1fr;gap:28px}.igrid{gap:10px}.igrid li:nth-child(2){transform:none}}
+/* Worlds without slider (2026-12-22) */
+.reel{flex-wrap:nowrap;overflow:visible;scroll-snap-type:none;max-width:1500px;margin:0 auto;padding:10px 24px 24px;gap:16px}
+.world{flex:1 1 0;min-width:0}
+.world b{font-size:clamp(13px,1.1vw,17px)}
+.world q{font-size:clamp(11.5px,.85vw,13px);padding:50px 10px 12px;margin-left:0;margin-right:0}
+.world q .item{width:76px;height:76px;margin-left:-38px;top:-38px}
+.swipe{display:none}
+@media (max-width:900px){.reel{display:grid;grid-template-columns:1fr 1fr;gap:34px 14px;padding:10px 16px 20px}.world{min-width:0}.world:last-child{grid-column:1/-1;width:50%;justify-self:center}.world b{font-size:15px}.world q{font-size:12px}}
