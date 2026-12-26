@@ -272,3 +272,15 @@ h2{font-family:Cinzel,Georgia,serif;font-weight:800;font-size:clamp(30px,4.2vw,5
 /* Studio line under logo (2026-12-23) */
 .logo span{display:flex;flex-direction:column;line-height:1.05}
 .logo span small{font-family:Nunito,"Segoe UI",sans-serif;font-size:11px;font-weight:800;letter-spacing:.08em;color:#d9d0ff;margin-top:3px}
+/* Lantern Festival invitation (2026-12-26) */
+.fest{position:relative;display:block;margin:56px auto 10px;max-width:1080px;border-radius:28px;overflow:hidden;border:4px solid var(--gold);box-shadow:0 24px 60px #0009;text-decoration:none;color:#fff}
+.fest img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
+.fest .ftxt{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:8px;padding:34px 40px;background:linear-gradient(90deg,#14103aee 0%,#14103aaa 42%,transparent 70%)}
+.fest .kick{margin:0;color:#ffd6e6}
+.fest b{font-family:Cinzel,serif;font-size:clamp(24px,3vw,38px);font-weight:900;line-height:1.1;max-width:12em}
+.fest .fp{max-width:28em;color:#e9e2f5;font-size:16px}
+.fest .fbtn{margin-top:8px;background:var(--rose);color:#fff;font-weight:900;border-radius:999px;padding:12px 24px;box-shadow:0 6px 0 #c9456f;transition:transform .2s}
+.fest:hover .fbtn{transform:translateY(-2px)}
+@media (max-width:760px){.fest img{aspect-ratio:3/4}.fest .ftxt{padding:22px;background:linear-gradient(0deg,#14103af2 0%,#14103acc 60%,transparent 90%)}.fest .fp{font-size:14px}}
+.fframe{position:fixed;left:0;right:0;bottom:0;top:var(--navh,66px);background:#120d26}
+.fframe iframe{display:block;width:100%;height:100%;border:0}
