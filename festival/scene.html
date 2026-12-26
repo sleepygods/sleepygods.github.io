@@ -19,7 +19,7 @@ button:hover{background:#3f3a8a}button:focus-visible{outline:3px solid #ffd23f;o
 #hint{display:inline-block;margin:10px 0 0;background:#120d26b0;padding:6px 14px;border-radius:999px;font-size:13px;transition:opacity .6s}
 #hint.off{opacity:0}
 #card{display:block;position:fixed;left:24px;bottom:120px;max-width:340px;background:#fff3dc;color:#2a2430;border:3px solid #120d26;border-radius:16px;padding:12px 16px;box-shadow:0 6px 0 #120d26;transform:translateY(160%);transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
-#card.on{transform:none}#card b{display:block;font:600 19px Cinzel,serif;color:#a8261f}#card span{font-size:15px}
+#card.on{transform:none}#card:not(.on){transform:translateY(calc(100% + 160px));opacity:0;visibility:hidden;transition:transform .35s ease-in,opacity .3s,visibility 0s .35s}/* site 2026-12-26: hidden card fully off screen */#card b{display:block;font:600 19px Cinzel,serif;color:#a8261f}#card span{font-size:15px}
 #wk{position:fixed;right:20px;bottom:20px;text-align:right}#wk.on{display:block}#wk span{display:block;font-size:14px;margin-bottom:8px;background:#120d26b0;padding:6px 12px;border-radius:999px}
 .pad{display:grid;grid-template-columns:repeat(3,48px);gap:6px;justify-content:end}.pad button{padding:0;width:48px}
 #kup{grid-column:2}#kleft{grid-column:1;grid-row:2}#kdown{grid-column:2;grid-row:2}#kright{grid-column:3;grid-row:2}
